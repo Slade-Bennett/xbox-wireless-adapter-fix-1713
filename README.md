@@ -1,4 +1,6 @@
-<h1 align="center">Xbox Wireless Adapter (Model 1713) Driver Fix for Windows 11</h1>
+<p align="center">
+  <img src="assets/banner.png" alt="Xbox Wireless Adapter (Model 1713) Driver Fix for Windows 11" width="100%">
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-11%20x64-107c10?labelColor=2b3034" alt="For Windows 11 x64">
@@ -6,15 +8,14 @@
   <img src="https://img.shields.io/badge/driver-21.50.45.656-107c10?labelColor=2b3034" alt="Driver version 21.50.45.656">
 </p>
 
-<p align="center">
-  <img src="Screenshots/0.png" alt="Xbox Wireless Adapter for Windows, Model 1713, in its retail box" width="300">
-</p>
-
 Windows 11 may not install a driver for the original Xbox Wireless Adapter. The adapter then shows up in Device Manager as **XBOX ACC** with a warning icon, and controllers can't connect to it. This guide fixes that by installing Microsoft's own signed driver by hand.
 
 ## Before you start
 
-- **Check the model number.** It is printed on the adapter. This driver is only for **Model 1713**, the larger one shown above. The smaller Model 1790 needs a different driver.
+- **Check the model number.** It is printed on the adapter. This driver is only for **Model 1713**, the larger one shown here. The smaller Model 1790 needs a different driver.
+
+  <img src="Screenshots/0.png" alt="Xbox Wireless Adapter for Windows, Model 1713, in its retail box" width="200">
+
 - **Use a 64-bit Intel or AMD PC.** The driver does not support Windows on ARM.
 - **Sign in with an administrator account.** Windows needs one to install drivers.
 
