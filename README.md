@@ -21,7 +21,7 @@ Windows 11 may not install a driver for the original Xbox Wireless Adapter. The 
 
 ## Step 1: Get the driver
 
-[**Download this repository as a ZIP**](https://github.com/Slade-Bennett/Xbox-Wireless-Adapter-Fix-1713/archive/refs/heads/main.zip), then right-click it and choose **Extract All**. The driver is in the `Driver` folder.
+[**Download this repository as a ZIP**](https://github.com/Slade-Bennett/xbox-wireless-adapter-fix-1713/archive/refs/heads/main.zip), then right-click it and choose **Extract All**. The driver is in the `Driver` folder.
 
 <details>
 <summary><b>Or download the driver from Microsoft instead</b></summary>
